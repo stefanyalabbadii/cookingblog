@@ -1,0 +1,133 @@
+[
+  {
+    "title": "Maqluba",
+    "ingredients": [
+      "Rice",
+      "Chicken",
+      "Eggplant",
+      "Cauliflower",
+      "Potatoes",
+      "Tomatoes",
+      "Onions",
+      "Vegetable Oil",
+      "Spices (Turmeric, Allspice, Cardamom, Salt, Pepper)"
+    ],
+    "recipe": [
+      "Cut the chicken into pieces and boil it with onions, cardamom, salt, and pepper until tender.",
+      "Slice eggplant, cauliflower, and potatoes, then fry them in vegetable oil until golden brown.",
+      "In a large pot, layer the fried vegetables, chicken, and rice. Add a layer of sliced tomatoes on top.",
+      "Pour chicken broth into the pot to cover the ingredients. Cook on medium heat until the rice is fully cooked.",
+      "Flip the pot upside down onto a serving platter and garnish with toasted nuts."
+    ],
+    "image": "/maqluba.jpg"
+  },
+  {
+    "title": "Tabbouleh",
+    "ingredients": [
+      "Fresh Parsley",
+      "Tomatoes",
+      "Bulgur",
+      "Green Onions",
+      "Mint",
+      "Lemon Juice",
+      "Olive Oil",
+      "Salt",
+      "Pepper"
+    ],
+    "recipe": [
+      "Soak bulgur in water for 15 minutes, then drain and squeeze out excess water.",
+      "Finely chop parsley, mint, tomatoes, and green onions.",
+      "In a large bowl, mix bulgur with the chopped vegetables.",
+      "Add lemon juice, olive oil, salt, and pepper. Toss everything together and serve."
+    ],
+    "image": "/tabbouleh.jpg"
+  },
+  {
+    "title": "Mansaf",
+    "ingredients": [
+      "Lamb Meat",
+      "Rice",
+      "Jameed (Dry Yogurt or Liquid Jameed)",
+      "Ghee",
+      "Onions",
+      "Almonds",
+      "Pine Nuts",
+      "Salt",
+      "Black Pepper"
+    ],
+    "recipe": [
+      "Boil lamb with onions, salt, and pepper until tender.",
+      "Dissolve jameed in water (if using dry jameed) and simmer it on low heat until smooth.",
+      "Add the cooked lamb and some broth to the jameed sauce and simmer for 20 minutes.",
+      "Cook rice in ghee until fluffy.",
+      "Serve the rice topped with lamb and jameed sauce. Garnish with toasted almonds and pine nuts."
+    ],
+    "image": "/mansaf.jpg"
+  },
+  {
+    "title": "Potatoes Over Meat",
+    "ingredients": [
+      "Potatoes",
+      "Ground Beef",
+      "Parsley",
+      "Breadcrumbs",
+      "Salt",
+      "Black Pepper",
+      "Turmeric",
+      "Heavy Whipping Cream",
+      "Mozzarella Cheese",
+      "Onions"
+    ],
+    "recipe": [
+      "Cook ground beef with parsley, onions, salt, and pepper.",
+      "Mash the potatoes and add turmeric and butter. Make them into balls and cover them with breadcrumbs.",
+      "Layer the meat in a tray, add the potato balls over the meat.",
+      "Pour heavy whipping cream over the layers and sprinkle mozzarella cheese on top.",
+      "Bake in a preheated oven at 375°F (190°C) until the potatoes are tender and the cheese is golden."
+    ],
+    "image": "/potato.jpg"
+  },
+  {
+    "title": "Kufta",
+    "ingredients": [
+      "Ground Beef or Lamb",
+      "Parsley",
+      "Onions",
+      "Tomatoes",
+      "Salt",
+      "Black Pepper",
+      "Allspice",
+      "Tahini (optional)"
+    ],
+    "recipe": [
+      "Mix ground beef with finely chopped parsley, onions, salt, pepper, and allspice. Form into oval patties.",
+      "Layer the patties in a baking dish with slices of tomatoes on top.",
+      "Bake in a preheated oven at 375°F (190°C) until the meat is fully cooked.",
+      "(Optional) Mix tahini with lemon juice and water to create a sauce, pour over the kufta, and bake for another 10 minutes."
+    ],
+    "image": "/kufta.jpg"
+  },
+  {
+    "title": "Quinoa Salad",
+    "ingredients": [
+      "Quinoa",
+      "Cucumber",
+      "Cherry Tomatoes",
+      "Parsley",
+      "Mint",
+      "Red Onion",
+      "Feta Cheese",
+      "Lemon Juice",
+      "Olive Oil",
+      "Salt",
+      "Pepper"
+    ],
+    "recipe": [
+      "Rinse quinoa and cook according to package instructions. Let it cool.",
+      "Finely chop cucumber, cherry tomatoes, parsley, mint, and red onion.",
+      "In a large bowl, mix quinoa with the chopped vegetables and feta cheese.",
+      "Add lemon juice, olive oil, salt, and pepper. Toss everything together and serve chilled."
+    ],
+    "image": "/quinoasalad.jpg"
+  }
+]
